@@ -1,0 +1,16 @@
+# local session files produced by the demo and by hand
+fathomfleet-demo-session.json
+*.session.json
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# environment
+.env
+
+# tooling
+.pytest_cache/
+.coverage

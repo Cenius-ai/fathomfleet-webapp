@@ -1,0 +1,9 @@
+# FathomFleet runtime dependencies.
+#
+# None. FathomFleet is a single Python file that uses the standard library
+# only (argparse, csv, json, math, dataclasses, pathlib, tempfile) and runs on
+# Python 3.10 or newer.  The test suite uses the standard library's unittest
+# module, so there is no test runner to pin either.
+#
+# This file exists so `pip install -r requirements.txt` succeeds as a no-op
+# and so the dependency contract is explicit for the whole project.
