@@ -81,7 +81,7 @@ _Full guide: [`USAGE.md`](USAGE.md)_
 
 ## Architecture
 
-Full-stack app project, delivered as a complete runnable codebase (28 files). Top-level layout: `examples/`, `samples/`, `tests/`. One command (`./install.sh`) covers dependency setup and demo-data seeding. For environment-specific setup, see [`INSTALL.md`](INSTALL.md).
+Full-stack app project, delivered as a complete runnable codebase (18 files). Top-level layout: `examples/`, `samples/`, `tests/`. One command (`./install.sh`) covers dependency setup and demo-data seeding. For environment-specific setup, see [`INSTALL.md`](INSTALL.md).
 
 ## FAQ
 
